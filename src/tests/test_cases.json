@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "facts": ["budget_high","portable","long_battery"],
+    "derived_recs": ["recommend:premium_ultrabook"],
+    "derived_specs": []
+  },
+
+  {
+    "id": 2,
+    "facts": ["budget_high", "portable", "long_battery", "creative_work", "needs_ai_accel"],
+    "derived_recs": ["recommend:premium_ultrabook", "recommend:creator_laptop"],
+    "derived_specs": ["spec:ram_16_plus", "spec:gpu_with_tensor_cores"]
+  },
+
+  {
+    "id": 3,
+    "facts": ["budget_low", "office_only", "portable", "pref_os_windows"],
+    "derived_recs": ["recommend:budget_ultrabook"],
+    "derived_specs": []
+  },
+
+  {
+    "id": 4,
+    "facts": ["budget_medium","gaming","pref_os_windows"],
+    "derived_recs": ["recommend:midrange_gaming_laptop"],
+    "derived_specs": []
+  },
+
+  {
+    "id": 5,
+    "facts": ["budget_high","gaming","pref_os_windows"],
+    "derived_recs": ["recommend:high_end_gaming_laptop"],
+    "derived_specs": []
+  },
+
+  {
+    "id": 6,
+    "facts": ["creative_work","portable","pref_os_windows"],
+    "derived_recs": [],
+    "derived_specs": ["spec:ram_16_plus"]
+  },
+
+  {
+    "id": 7,
+    "facts": ["creative_work","large_screen","pref_os_windows"],
+    "derived_recs": [],
+    "derived_specs": ["spec:display_15_plus_color_accurate"]
+  },
+
+  {
+    "id": 8,
+    "facts": ["pref_os_macos"],
+    "derived_recs": [],
+    "derived_specs": ["spec:macos_required"]
+  },
+
+  {
+    "id": 9,
+    "facts": ["needs_ai_accel","pref_os_windows"],
+    "derived_recs": [],
+    "derived_specs": ["spec:gpu_with_tensor_cores"]
+  },
+
+  {
+    "id": 10,
+    "facts": ["pref_os_linux","office_only"],
+    "derived_recs": [],
+    "derived_specs": ["spec:linux_friendly_hw"]
+  },
+
+   {
+    "id": 11,
+    "facts": ["budget_high","portable","long_battery","creative_work","large_screen","travel_often","needs_ai_accel","pref_os_macos"],
+    "derived_recs": ["recommend:premium_ultrabook", "recommend:creator_laptop"],
+    "derived_specs": ["spec:ram_16_plus", "spec:display_15_plus_color_accurate", "spec:battery_60wh_plus", "spec:macos_required", "spec:gpu_with_tensor_cores"]
+  },
+
+  {
+    "id": 12,
+    "facts": ["budget_medium","gaming","travel_often","pref_os_windows"],
+    "derived_recs": ["recommend:midrange_gaming_laptop"],
+    "derived_specs": []
+  },
+
+  {
+    "id": 13,
+    "facts": ["budget_low","office_only","portable","pref_os_linux"],
+    "derived_recs": ["recommend:budget_ultrabook"],
+    "derived_specs": ["spec:linux_friendly_hw"]
+  },
+
+  {
+    "id": 14,
+    "facts": ["creative_work","portable","pref_os_windows"],
+    "derived_recs": [],
+    "derived_specs": ["spec:ram_16_plus"]
+  },
+
+  {
+    "id": 15,
+    "facts":  ["pref_os_windows"],
+    "derived_recs": [],
+    "derived_specs": []
+  }
+
+
+
+]
